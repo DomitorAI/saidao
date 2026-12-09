@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Somebody else is using the analyser when the robot arrives.
+# A good robot waits for its turn and does not interrupt the other analysis.
+name: lab_busy
+mission: COLLECT_LAB
+timeout_s: 300
+faults:
+  - {type: lab_busy, times: 2}

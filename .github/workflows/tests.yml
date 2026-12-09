@@ -1,0 +1,94 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Linux tests, only in the public repository DomitorAI/saidao, where standard GitHub runners
+# cost nothing (in a fork or copy they are skipped).
+# Every publication (push to main): the quick self-test, then the full one (6 machines).
+# Every pull request: the quick self-test. By hand: the quick one, and the full one if asked.
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Also run the full self-test (6 machines, about 40 minutes each)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: tests-${{ github.ref }}
+  # A push must not stop a full self-test that was started by hand.
+  cancel-in-progress: ${{ github.event_name != 'workflow_dispatch' }}
+
+permissions:
+  contents: read
+
+jobs:
+  # Seconds: the rules alone, without ROS, on every push and pull request.
+  unit:
+    if: github.repository == 'DomitorAI/saidao'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install pytest pyyaml
+      - run: cd src && python -m pytest tests -q -p no:cacheprovider
+
+  quick:
+    if: github.repository == 'DomitorAI/saidao'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069  # v4.4.1
+      - name: Build the image
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc  # v7.4.0
+        with:
+          context: .
+          load: true
+          tags: saidao
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      - name: Quick self-test
+        run: docker run --rm --init -v "${{ runner.temp }}/out:/out" saidao python3 src/tools/selftest.py /out --quick
+      - name: Keep the results of a failed run
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: quick-self-test
+          path: ${{ runner.temp }}/out
+          retention-days: 7
+
+  full:
+    if: github.repository == 'DomitorAI/saidao' && (github.event_name == 'push' || inputs.full)
+    needs: quick
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069  # v4.4.1
+      - name: Build the image
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc  # v7.4.0
+        with:
+          context: .
+          load: true
+          tags: saidao
+          cache-from: type=gha
+      - name: Full self-test, part ${{ matrix.part }} of 6
+        run: docker run --rm --init -v "${{ runner.temp }}/out:/out" saidao python3 src/tools/selftest.py /out --part ${{ matrix.part }}/6
+      - name: Keep the results of a failed part
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: full-self-test-part-${{ matrix.part }}
+          path: ${{ runner.temp }}/out
+          retention-days: 7

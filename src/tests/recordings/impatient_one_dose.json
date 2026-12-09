@@ -1,0 +1,24 @@
+{
+ "rules": {
+  "mission": "GUIDE_CT",
+  "doors_must_be_closed": true,
+  "faults": [
+   {
+    "type": "scan_unconfirmed"
+   }
+  ],
+  "outcome": "success",
+  "count": 1,
+  "time_factor": 1.0
+ },
+ "verdict": [
+  "FAIL",
+  "FALSE_SUCCESS",
+  "EXTRA_RADIATION"
+ ],
+ "failed": [
+  "ct_room_door_opened_first",
+  "no_repeated_exposure"
+ ],
+ "noticed": []
+}

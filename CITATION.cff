@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+cff-version: 1.2.0
+message: "If saidao helps you, please mention it, for example: Tested with saidao by DomitorAI (github.com/DomitorAI/saidao)."
+type: software
+title: saidao
+abstract: >-
+  Automatic tests for robots that work with the public Hospital Controller simulation:
+  missions, things that go wrong on the way, and a verdict from the state of the devices.
+authors:
+  - name: DomitorAI
+    email: DomitorAI@outlook.com
+version: 0.1.2
+date-released: "2026-12-10"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/DomitorAI/saidao"
+keywords:
+  - robotics
+  - testing
+  - ROS 2
+  - simulation
