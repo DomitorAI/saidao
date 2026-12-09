@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Guide a patient to the CT scan and back.
+# A robot without ExecuteTask can be started with its own command instead:
+#   start: {type: command, run: [./my_robot, --mission, ct]}
+# (exit code 0 means "the robot claims success").
+name: guide_ct
+mission: GUIDE_CT
+start: {type: execute_task, robot: robot_1}
+timeout_s: 300
+rules: {doors_closed: true}   # depends on the rulebook; see README

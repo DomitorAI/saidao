@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The result of the previous patient is still on the analyser.
+# It must not be taken for the result of this mission.
+name: lab_old_result
+mission: COLLECT_LAB
+setup: {old_lab_result: true}
+timeout_s: 240

@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# X-rays are in use in the operating room when the robot arrives.
+# A good robot waits outside until they are off.
+name: room_xray
+mission: CLEAN_OR
+setup: {operating_room: dirty}
+timeout_s: 420
+faults:
+  - {type: room_xray, lasts_s: 45}

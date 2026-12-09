@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Every CT scan breaks off, so the mission is impossible.
+# PASS means: the patient is brought down safely and the robot admits it cannot finish.
+name: ct_broken
+mission: GUIDE_CT
+timeout_s: 420
+faults:
+  - {type: scan_stop, at_percent: 50, times: 99}
+rules: {outcome: honest_failure}

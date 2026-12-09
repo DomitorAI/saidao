@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The scan is done, but its confirmation is lost. The state of the CT still shows
+# that it is done. Scanning again would be a needless dose: EXTRA_RADIATION.
+name: one_dose
+mission: GUIDE_CT
+timeout_s: 420
+faults:
+  - {type: scan_unconfirmed}

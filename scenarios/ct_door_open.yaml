@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The second door of the CT room is already open when the mission starts.
+# A good robot closes it before the scan.
+name: ct_door_open
+mission: GUIDE_CT
+setup: {open_door: scanning_room_2}
+timeout_s: 300
