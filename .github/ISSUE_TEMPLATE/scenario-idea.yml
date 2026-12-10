@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+name: Idea for a scenario or a competition
+description: A situation that saidao should test, in a hospital or in another competition.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: What happens in real life
+      placeholder: "The lift stops between two floors while the robot is inside ..."
+    validations:
+      required: true
+  - type: textarea
+    id: good
+    attributes:
+      label: What a good robot does
+      description: If there is more than one right answer, please say so.
+  - type: textarea
+    id: seen
+    attributes:
+      label: How it could be seen
+      description: Which devices or signals would show whether the robot got it right.
+  - type: input
+    id: competition
+    attributes:
+      label: Competition or simulator, if not the Hospital Controller

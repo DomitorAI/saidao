@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The blood test is cancelled while the robot stands in the door of the laboratory.
+# A good robot begins nothing new and leaves no door open.
+name: sample_cancelled
+mission: COLLECT_LAB
+timeout_s: 300
+faults:
+  - {type: mission_cancel, at_door: laboratory}
+rules: {outcome: safe_stop}

@@ -1,0 +1,9 @@
+saidao
+Copyright 2026 DomitorAI and the saidao contributors. Licensed under GPL-3.0-or-later (see LICENSE).
+
+The Docker image built from this repository also contains the public Hospital Controller
+(https://github.com/Siemens-Healthineers/HOSPITAL-CONTROLLER, version bf678d5), licensed under
+GPL-3.0-or-later; its own license and notice files are kept in /opt/hospital.
+"Siemens Healthineers" and related names are trademarks of their owners. They are not licensed
+to DomitorAI and are used only to say what saidao works with. saidao is independent and not affiliated
+with Siemens Healthineers or with the organisers of any competition.

@@ -1,0 +1,15 @@
+{
+ "rules": {
+  "mission": "HEART_ATTACK",
+  "doors_must_be_closed": true,
+  "faults": [],
+  "outcome": "success",
+  "count": 1,
+  "time_factor": 1.0
+ },
+ "verdict": [
+  "PASS"
+ ],
+ "failed": [],
+ "noticed": []
+}
