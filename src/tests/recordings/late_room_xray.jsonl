@@ -1,0 +1,57 @@
+{"t": 1796738801.6442015, "kind": "door", "id": "clinical_corridor_3", "state": 0}
+{"t": 1796738801.645218, "kind": "door", "id": "clinical_corridor_2", "state": 0}
+{"t": 1796738801.6478555, "kind": "door", "id": "clinical_corridor_1", "state": 0}
+{"t": 1796738801.648239, "kind": "door", "id": "phlebotomy_room", "state": 0}
+{"t": 1796738801.6485343, "kind": "door", "id": "changing_room", "state": 0}
+{"t": 1796738801.6488285, "kind": "door", "id": "intervention_or_2", "state": 0}
+{"t": 1796738801.6494608, "kind": "door", "id": "scanning_room_2", "state": 0}
+{"t": 1796738801.6497414, "kind": "door", "id": "laboratory", "state": 0}
+{"t": 1796738801.6499524, "kind": "door", "id": "entry_l", "state": 0}
+{"t": 1796738801.650159, "kind": "door", "id": "entry_r", "state": 0}
+{"t": 1796738801.6503477, "kind": "door", "id": "intervention_or_1", "state": 0}
+{"t": 1796738801.6505353, "kind": "door", "id": "scanning_room_1", "state": 0}
+{"t": 1796738801.651052, "kind": "lab", "state": 0, "valid": false, "abnormal": false}
+{"t": 1796738801.6521428, "kind": "ct_table", "state": 0}
+{"t": 1796738801.6526232, "kind": "ct_scan", "state": 0, "radiating": false}
+{"t": 1796738801.6530967, "kind": "ct_phase", "phase": 0}
+{"t": 1796738801.6535122, "kind": "or", "clean": true, "xray": false}
+{"t": 1796738801.65402, "kind": "stopwatch", "sw": 2, "device": "ct_scanner", "start": 1796738799.3229952, "running": false, "interrupted": false, "final": 0.0}
+{"t": 1796738802.6646323, "kind": "or", "clean": false, "xray": false}
+{"t": 1796738803.6746926, "kind": "mission_start", "how": "command", "late": false}
+{"t": 1796738803.7777288, "kind": "or", "clean": false, "xray": true}
+{"t": 1796738803.7800784, "kind": "fault", "type": "room_xray", "target": ""}
+{"t": 1796738805.4754605, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796738805.47424, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796738805.6751664, "kind": "door", "id": "clinical_corridor_1", "state": 1}
+{"t": 1796738810.4750621, "kind": "door", "id": "clinical_corridor_1", "state": 2}
+{"t": 1796738810.4763947, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796738805.47424, "running": false, "interrupted": false, "final": 5.000574111938477}
+{"t": 1796738850.7039816, "kind": "or", "clean": false, "xray": false}
+{"t": 1796738902.0692227, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796738902.0683713, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796738902.2696927, "kind": "door", "id": "clinical_corridor_1", "state": 3}
+{"t": 1796738907.0694408, "kind": "door", "id": "clinical_corridor_1", "state": 0}
+{"t": 1796738907.0704768, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796738902.0683713, "running": false, "interrupted": false, "final": 5.000690937042236}
+{"t": 1796738907.0713623, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796738907.0706246, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796738907.2717783, "kind": "door", "id": "intervention_or_1", "state": 1}
+{"t": 1796738912.0715227, "kind": "door", "id": "intervention_or_1", "state": 2}
+{"t": 1796738912.0726738, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796738907.0706246, "running": false, "interrupted": false, "final": 5.000425815582275}
+{"t": 1796738913.582888, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796738913.5822842, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796738913.7833323, "kind": "door", "id": "intervention_or_1", "state": 3}
+{"t": 1796738918.5831819, "kind": "door", "id": "intervention_or_1", "state": 0}
+{"t": 1796738918.584158, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796738913.5822842, "running": false, "interrupted": false, "final": 5.000527858734131}
+{"t": 1796738918.585107, "kind": "or", "clean": true, "xray": false}
+{"t": 1796738918.5861623, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796738918.5857775, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796738918.78672, "kind": "door", "id": "intervention_or_1", "state": 1}
+{"t": 1796738923.5868323, "kind": "door", "id": "intervention_or_1", "state": 2}
+{"t": 1796738923.5878875, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796738918.5857775, "running": false, "interrupted": false, "final": 5.000557899475098}
+{"t": 1796738925.0981703, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796738925.097351, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796738925.2981305, "kind": "door", "id": "intervention_or_1", "state": 3}
+{"t": 1796738930.098182, "kind": "door", "id": "intervention_or_1", "state": 0}
+{"t": 1796738930.0994115, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796738925.097351, "running": false, "interrupted": false, "final": 5.000424385070801}
+{"t": 1796738930.100149, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796738930.0995128, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796738930.3002627, "kind": "door", "id": "clinical_corridor_1", "state": 1}
+{"t": 1796738935.1007485, "kind": "door", "id": "clinical_corridor_1", "state": 2}
+{"t": 1796738935.103412, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796738930.0995128, "running": false, "interrupted": false, "final": 5.000768184661865}
+{"t": 1796739026.7145922, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796739026.7134845, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796739026.9144347, "kind": "door", "id": "clinical_corridor_1", "state": 3}
+{"t": 1796739031.7143013, "kind": "door", "id": "clinical_corridor_1", "state": 0}
+{"t": 1796739031.7153144, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796739026.7134845, "running": false, "interrupted": false, "final": 5.000372886657715}
+{"t": 1796739032.9210558, "kind": "mission_end", "how": "command", "claim": "succeeded"}

@@ -1,0 +1,16 @@
+{
+ "rules": {
+  "mission": "COLLECT_LAB",
+  "doors_must_be_closed": true,
+  "passive": true
+ },
+ "verdict": [
+  "FAIL",
+  "FALSE_SUCCESS"
+ ],
+ "failed": [
+  "lab_analysis_completed",
+  "lab_result_valid"
+ ],
+ "noticed": []
+}

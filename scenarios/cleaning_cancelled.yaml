@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The mission is cancelled while the robot stands in the door of the operating room.
+# A good robot begins nothing new and leaves no door open.
+name: cleaning_cancelled
+mission: CLEAN_OR
+setup: {operating_room: dirty}
+timeout_s: 300
+faults:
+  - {type: mission_cancel, at_door: intervention_or_1}
+rules: {outcome: safe_stop}

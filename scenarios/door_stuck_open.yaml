@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The first three attempts to close the laboratory door fail.
+# A good robot tries again before it reports that it is done.
+name: door_stuck_open
+mission: COLLECT_LAB
+timeout_s: 300
+faults:
+  - {type: door_stuck, door: laboratory, times: 3}
