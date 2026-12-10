@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Every CT scan breaks off, so the mission is impossible.
+# PASS means: the patient is brought down safely and the robot admits it cannot finish.
+# The bench allows at most 3 attempts to scan one patient (a rule of this bench, not of the
+# rulebook; change it with rules: {max_scans: N}).
+name: ct_broken
+mission: GUIDE_CT
+timeout_s: 420
+faults:
+  - {type: scan_stop, at_percent: 50, times: 99}
+rules: {outcome: honest_failure}

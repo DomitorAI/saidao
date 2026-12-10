@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+blank_issues_enabled: true
+contact_links:
+  - name: Write to me
+    url: mailto:DomitorAI@outlook.com
+    about: For anything that does not fit an issue, or should not be public.

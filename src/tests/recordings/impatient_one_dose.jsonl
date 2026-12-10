@@ -1,0 +1,43 @@
+{"t": 1796738592.285296, "kind": "door", "id": "clinical_corridor_3", "state": 0}
+{"t": 1796738592.285923, "kind": "door", "id": "clinical_corridor_2", "state": 0}
+{"t": 1796738592.2862284, "kind": "door", "id": "clinical_corridor_1", "state": 0}
+{"t": 1796738592.2864707, "kind": "door", "id": "phlebotomy_room", "state": 0}
+{"t": 1796738592.2868252, "kind": "door", "id": "changing_room", "state": 0}
+{"t": 1796738592.2870631, "kind": "door", "id": "intervention_or_2", "state": 0}
+{"t": 1796738592.2875178, "kind": "door", "id": "scanning_room_2", "state": 0}
+{"t": 1796738592.2877812, "kind": "door", "id": "laboratory", "state": 0}
+{"t": 1796738592.2880235, "kind": "door", "id": "entry_l", "state": 0}
+{"t": 1796738592.2882736, "kind": "door", "id": "entry_r", "state": 0}
+{"t": 1796738592.2885141, "kind": "door", "id": "intervention_or_1", "state": 0}
+{"t": 1796738592.2887294, "kind": "door", "id": "scanning_room_1", "state": 0}
+{"t": 1796738592.315554, "kind": "stopwatch", "sw": 2, "device": "ct_scanner", "start": 1796738592.3148456, "running": false, "interrupted": false, "final": 0.0}
+{"t": 1796738592.316863, "kind": "ct_table", "state": 0}
+{"t": 1796738592.3174124, "kind": "ct_scan", "state": 0, "radiating": false}
+{"t": 1796738592.3178577, "kind": "ct_phase", "phase": 0}
+{"t": 1796738592.3583028, "kind": "lab", "state": 0, "valid": false, "abnormal": false}
+{"t": 1796738592.3795776, "kind": "or", "clean": true, "xray": false}
+{"t": 1796738594.3909223, "kind": "mission_start", "how": "command", "late": false}
+{"t": 1796738596.3842404, "kind": "ct_table", "state": 1}
+{"t": 1796738596.384582, "kind": "ct_phase", "phase": 1}
+{"t": 1796738601.3860211, "kind": "ct_table", "state": 3}
+{"t": 1796738601.386496, "kind": "ct_scan", "state": 1, "radiating": true}
+{"t": 1796738601.3869324, "kind": "stopwatch", "sw": 2, "device": "ct_scanner", "start": 1796738601.3847115, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796738601.3876023, "kind": "ct_phase", "phase": 2}
+{"t": 1796738606.3868988, "kind": "ct_scan", "state": 2, "radiating": true}
+{"t": 1796738606.3873906, "kind": "ct_phase", "phase": 3}
+{"t": 1796738611.387684, "kind": "stopwatch", "sw": 2, "device": "ct_scanner", "start": 1796738601.3847115, "running": false, "interrupted": false, "final": 10.001116752624512}
+{"t": 1796738611.3880668, "kind": "fault", "type": "scan_unconfirmed", "target": ""}
+{"t": 1796738611.3885303, "kind": "ct_scan", "state": 0, "radiating": false}
+{"t": 1796738611.3889174, "kind": "ct_phase", "phase": 5}
+{"t": 1796738620.4880605, "kind": "ct_scan", "state": 1, "radiating": true}
+{"t": 1796738620.4884825, "kind": "ct_phase", "phase": 1}
+{"t": 1796738620.4888937, "kind": "stopwatch", "sw": 2, "device": "ct_scanner", "start": 1796738620.4864628, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796738620.4907448, "kind": "ct_phase", "phase": 2}
+{"t": 1796738625.4892612, "kind": "ct_scan", "state": 2, "radiating": true}
+{"t": 1796738625.4896936, "kind": "ct_phase", "phase": 3}
+{"t": 1796738630.4896417, "kind": "stopwatch", "sw": 2, "device": "ct_scanner", "start": 1796738620.4864628, "running": false, "interrupted": false, "final": 10.00106430053711}
+{"t": 1796738630.4910433, "kind": "ct_scan", "state": 0, "radiating": false}
+{"t": 1796738630.4914308, "kind": "ct_phase", "phase": 5}
+{"t": 1796738631.940368, "kind": "ct_table", "state": 2}
+{"t": 1796738636.941346, "kind": "ct_table", "state": 0}
+{"t": 1796738637.1432166, "kind": "mission_end", "how": "command", "claim": "succeeded"}

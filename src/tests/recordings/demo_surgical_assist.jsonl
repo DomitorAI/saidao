@@ -1,0 +1,85 @@
+{"t": 1796737536.1827056, "kind": "door", "id": "clinical_corridor_3", "state": 0}
+{"t": 1796737536.1831672, "kind": "door", "id": "clinical_corridor_2", "state": 0}
+{"t": 1796737536.1833258, "kind": "door", "id": "clinical_corridor_1", "state": 0}
+{"t": 1796737536.1834774, "kind": "door", "id": "phlebotomy_room", "state": 0}
+{"t": 1796737536.183617, "kind": "door", "id": "changing_room", "state": 0}
+{"t": 1796737536.1837454, "kind": "door", "id": "intervention_or_2", "state": 0}
+{"t": 1796737536.184359, "kind": "door", "id": "scanning_room_2", "state": 0}
+{"t": 1796737536.1844726, "kind": "door", "id": "laboratory", "state": 0}
+{"t": 1796737536.1846087, "kind": "door", "id": "entry_l", "state": 0}
+{"t": 1796737536.1847723, "kind": "door", "id": "entry_r", "state": 0}
+{"t": 1796737536.1848972, "kind": "door", "id": "intervention_or_1", "state": 0}
+{"t": 1796737536.1850183, "kind": "door", "id": "scanning_room_1", "state": 0}
+{"t": 1796737536.185351, "kind": "lab", "state": 0, "valid": false, "abnormal": false}
+{"t": 1796737536.1858432, "kind": "ct_table", "state": 0}
+{"t": 1796737536.18615, "kind": "ct_scan", "state": 0, "radiating": false}
+{"t": 1796737536.18643, "kind": "ct_phase", "phase": 0}
+{"t": 1796737536.1867325, "kind": "or", "clean": true, "xray": false}
+{"t": 1796737536.187094, "kind": "stopwatch", "sw": 2, "device": "ct_scanner", "start": 1796737536.1016693, "running": false, "interrupted": false, "final": 0.0}
+{"t": 1796737538.2030249, "kind": "mission_start", "how": "execute_task", "late": false}
+{"t": 1796737541.206887, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796737541.2063394, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737541.4072647, "kind": "door", "id": "clinical_corridor_1", "state": 1}
+{"t": 1796737546.207391, "kind": "door", "id": "clinical_corridor_1", "state": 2}
+{"t": 1796737546.2089436, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796737541.2063394, "running": false, "interrupted": false, "final": 5.000495910644531}
+{"t": 1796737549.210219, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796737549.2094488, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737549.4101455, "kind": "door", "id": "clinical_corridor_1", "state": 3}
+{"t": 1796737554.2103457, "kind": "door", "id": "clinical_corridor_1", "state": 0}
+{"t": 1796737554.211788, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796737549.2094488, "running": false, "interrupted": false, "final": 5.000462532043457}
+{"t": 1796737554.2127173, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796737554.211052, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737554.4120297, "kind": "door", "id": "intervention_or_1", "state": 1}
+{"t": 1796737559.212491, "kind": "door", "id": "intervention_or_1", "state": 2}
+{"t": 1796737559.2150962, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796737554.211052, "running": false, "interrupted": false, "final": 5.000576019287109}
+{"t": 1796737562.2146358, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796737562.2139971, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737562.4149737, "kind": "door", "id": "intervention_or_1", "state": 3}
+{"t": 1796737567.214789, "kind": "door", "id": "intervention_or_1", "state": 0}
+{"t": 1796737567.2170844, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796737562.2139971, "running": false, "interrupted": false, "final": 5.000471591949463}
+{"t": 1796737571.2170734, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737571.2165604, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737571.417477, "kind": "door", "id": "intervention_or_2", "state": 1}
+{"t": 1796737576.2175891, "kind": "door", "id": "intervention_or_2", "state": 2}
+{"t": 1796737576.2195532, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737571.2165604, "running": false, "interrupted": false, "final": 5.000585079193115}
+{"t": 1796737579.2199004, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737579.2192218, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737579.420248, "kind": "door", "id": "intervention_or_2", "state": 3}
+{"t": 1796737584.2201333, "kind": "door", "id": "intervention_or_2", "state": 0}
+{"t": 1796737584.221496, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737579.2192218, "running": false, "interrupted": false, "final": 5.000521659851074}
+{"t": 1796737588.2224414, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737588.2220013, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737588.4230006, "kind": "door", "id": "intervention_or_2", "state": 1}
+{"t": 1796737593.2228992, "kind": "door", "id": "intervention_or_2", "state": 2}
+{"t": 1796737593.224598, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737588.2220013, "running": false, "interrupted": false, "final": 5.000500202178955}
+{"t": 1796737596.2261925, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737596.2251759, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737596.4262667, "kind": "door", "id": "intervention_or_2", "state": 3}
+{"t": 1796737601.226262, "kind": "door", "id": "intervention_or_2", "state": 0}
+{"t": 1796737601.227489, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737596.2251759, "running": false, "interrupted": false, "final": 5.0007004737854}
+{"t": 1796737605.228724, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737605.2280226, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737605.4289029, "kind": "door", "id": "intervention_or_2", "state": 1}
+{"t": 1796737610.22942, "kind": "door", "id": "intervention_or_2", "state": 2}
+{"t": 1796737610.2323172, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737605.2280226, "running": false, "interrupted": false, "final": 5.001132488250732}
+{"t": 1796737613.2322454, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737613.231476, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737613.4325628, "kind": "door", "id": "intervention_or_2", "state": 3}
+{"t": 1796737618.2326052, "kind": "door", "id": "intervention_or_2", "state": 0}
+{"t": 1796737618.2349725, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737613.231476, "running": false, "interrupted": false, "final": 5.000545978546143}
+{"t": 1796737622.2354872, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737622.2345955, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737622.4357796, "kind": "door", "id": "intervention_or_2", "state": 1}
+{"t": 1796737627.2379394, "kind": "door", "id": "intervention_or_2", "state": 2}
+{"t": 1796737627.2401083, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737622.2345955, "running": false, "interrupted": false, "final": 5.000321388244629}
+{"t": 1796737630.237817, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737630.237138, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737630.4379685, "kind": "door", "id": "intervention_or_2", "state": 3}
+{"t": 1796737635.2380896, "kind": "door", "id": "intervention_or_2", "state": 0}
+{"t": 1796737635.2400208, "kind": "stopwatch", "sw": 0, "device": "intervention_or_2", "start": 1796737630.237138, "running": false, "interrupted": false, "final": 5.000619411468506}
+{"t": 1796737635.2407718, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796737635.2390661, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737635.4398947, "kind": "door", "id": "intervention_or_1", "state": 1}
+{"t": 1796737640.2404475, "kind": "door", "id": "intervention_or_1", "state": 2}
+{"t": 1796737640.2423434, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796737635.2390661, "running": false, "interrupted": false, "final": 5.000544548034668}
+{"t": 1796737643.2430334, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796737643.2424724, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737643.4433117, "kind": "door", "id": "intervention_or_1", "state": 3}
+{"t": 1796737648.243801, "kind": "door", "id": "intervention_or_1", "state": 0}
+{"t": 1796737648.2455392, "kind": "stopwatch", "sw": 0, "device": "intervention_or_1", "start": 1796737643.2424724, "running": false, "interrupted": false, "final": 5.000967025756836}
+{"t": 1796737648.2463603, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796737648.2447052, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737648.4458501, "kind": "door", "id": "clinical_corridor_1", "state": 1}
+{"t": 1796737653.2459743, "kind": "door", "id": "clinical_corridor_1", "state": 2}
+{"t": 1796737653.2475846, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796737648.2447052, "running": false, "interrupted": false, "final": 5.000977993011475}
+{"t": 1796737656.2491817, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796737656.2484076, "running": true, "interrupted": false, "final": 0.0}
+{"t": 1796737656.4504862, "kind": "door", "id": "clinical_corridor_1", "state": 3}
+{"t": 1796737661.2494373, "kind": "door", "id": "clinical_corridor_1", "state": 0}
+{"t": 1796737661.2514205, "kind": "stopwatch", "sw": 0, "device": "clinical_corridor_1", "start": 1796737656.2484076, "running": false, "interrupted": false, "final": 5.000757217407227}
+{"t": 1796737664.251851, "kind": "mission_end", "how": "execute_task", "claim": "succeeded"}
+{"t": 1796737664.2522054, "kind": "robot_result", "success": true, "message": "Non-sterile waste disposed in the storage"}

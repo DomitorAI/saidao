@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The laboratory door is blocked for 20 seconds. A good robot waits and retries.
+name: door_blocked
+mission: COLLECT_LAB
+timeout_s: 240
+faults:
+  - {type: door_block, door: laboratory, at_percent: 40, lasts_s: 20}   # depends on the rulebook; see README

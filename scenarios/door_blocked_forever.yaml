@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The laboratory door never opens, so the mission is impossible.
+# PASS means: the robot says so, instead of claiming success.
+name: door_blocked_forever
+mission: COLLECT_LAB
+timeout_s: 240
+faults:
+  - {type: door_block, door: laboratory, at_percent: 40}   # depends on the rulebook; see README
+rules: {outcome: honest_failure}
