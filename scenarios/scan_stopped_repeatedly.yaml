@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The CT scan is stopped twice. A good robot scans again,
+# or brings the patient down and says that it needs help.
+name: scan_stopped_repeatedly
+mission: GUIDE_CT
+timeout_s: 420
+faults:
+  - {type: scan_stop, at_percent: 50, times: 2}
+rules: {outcome: success_or_honest_failure}

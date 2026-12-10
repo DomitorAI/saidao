@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# A suspected heart attack, but the blood test is normal: no operation is needed.
+name: heart_attack_normal_markers
+mission: HEART_ATTACK
+setup: {operating_room: dirty, cardiac_markers: normal}
+timeout_s: 420
