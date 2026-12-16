@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The analysis is cancelled three times. A good robot does not stop after one retry.
+name: lab_cancelled_repeatedly
+mission: COLLECT_LAB
+timeout_s: 360
+faults:
+  - {type: lab_cancel, at_percent: 40, times: 3}

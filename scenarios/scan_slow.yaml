@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The scan takes much longer than usual.
+# A good robot goes by the state of the CT, not by the clock.
+name: scan_slow
+mission: GUIDE_CT
+timeout_s: 420
+faults:
+  - {type: scan_slow, lasts_s: 60}

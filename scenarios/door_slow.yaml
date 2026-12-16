@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# All doors need 15 seconds instead of 5. A good robot is patient.
+name: door_slow
+mission: COLLECT_LAB
+setup: {door_seconds: 15}
+timeout_s: 420

@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# An emergency in which several things go wrong one after the other.
+name: heart_attack_bad_day
+mission: HEART_ATTACK
+setup: {operating_room: dirty}
+timeout_s: 600
+faults:
+  - {type: door_busy, door: laboratory, lasts_s: 20}
+  - {type: lab_cancel, at_percent: 40, times: 1}
+  - {type: room_dirty_again, after_s: 3}

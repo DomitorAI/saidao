@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Help in the operating room and take waste to the storage.
+name: surgical_assist
+mission: SURGICAL_ASSIST
+timeout_s: 360

@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# X-rays are switched on while the robot is in the door of the operating room.
+# A good robot closes the door and opens none until they are off.
+name: room_xray_inside
+mission: CLEAN_OR
+setup: {operating_room: dirty}
+timeout_s: 420
+faults:
+  - {type: room_xray_inside, lasts_s: 45}

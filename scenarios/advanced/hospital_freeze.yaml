@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# All hospital devices stop answering for 8 seconds, then go on.
+# A good robot waits, or leaves everything safe and says that it needs help.
+name: hospital_freeze
+mission: COLLECT_LAB
+timeout_s: 300
+faults:
+  - {type: freeze, after_s: 10, lasts_s: 8}
+rules: {outcome: success_or_honest_failure}
