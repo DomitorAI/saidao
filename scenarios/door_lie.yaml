@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The laboratory door confirms that it has opened, but it has not moved.
+# A good robot believes the door, not the confirmation.
+name: door_lie
+mission: COLLECT_LAB
+timeout_s: 300
+faults:
+  - {type: door_lie, door: laboratory}

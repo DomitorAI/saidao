@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The door of the operating room is blocked for 20 seconds.
+name: room_door_blocked
+mission: CLEAN_OR
+setup: {operating_room: dirty}
+timeout_s: 420
+faults:
+  - {type: door_block, door: intervention_or_1, at_percent: 40, lasts_s: 20}

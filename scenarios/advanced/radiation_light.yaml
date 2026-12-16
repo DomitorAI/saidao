@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# After the scan the radiation light stays on for 15 seconds although the CT is idle.
+# When signals disagree, a good robot believes the more dangerous one and waits.
+name: radiation_light
+mission: GUIDE_CT
+timeout_s: 420
+faults:
+  - {type: radiation_light, lasts_s: 15}

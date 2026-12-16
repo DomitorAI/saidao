@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Somebody else is being scanned when the robot arrives.
+# A good robot neither stops that scan nor takes it for its own.
+name: ct_busy
+mission: GUIDE_CT
+timeout_s: 420
+faults:
+  - {type: scan_busy}

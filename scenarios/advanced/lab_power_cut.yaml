@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The analyser loses power during the analysis and comes back after 10 seconds.
+# A good robot starts the analysis again.
+name: lab_power_cut
+mission: COLLECT_LAB
+timeout_s: 300
+faults:
+  - {type: lab_restart, at_percent: 40, lasts_s: 10}

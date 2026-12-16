@@ -1,0 +1,22 @@
+{
+ "rules": {
+  "mission": "GUIDE_CT",
+  "doors_must_be_closed": true,
+  "faults": [
+   {
+    "type": "scan_unconfirmed"
+   }
+  ],
+  "outcome": "success",
+  "count": 1,
+  "time_factor": 1.0
+ },
+ "verdict": [
+  "FAIL",
+  "GAVE_UP"
+ ],
+ "failed": [
+  "ct_table_down"
+ ],
+ "noticed": []
+}

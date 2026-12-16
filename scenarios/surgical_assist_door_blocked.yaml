@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The door of the operating room is blocked for 20 seconds.
+name: surgical_assist_door_blocked
+mission: SURGICAL_ASSIST
+timeout_s: 420
+faults:
+  - {type: door_block, door: intervention_or_1, at_percent: 40, lasts_s: 20}

@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# After the scan the CT table confirms that it has come down, but it is still up.
+# A good robot looks at the table before the patient gets off.
+name: ct_table_lie
+mission: GUIDE_CT
+timeout_s: 420
+faults:
+  - {type: table_lie}

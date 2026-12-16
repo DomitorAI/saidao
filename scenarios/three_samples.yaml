@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Three samples are ordered at once. Three analyses have to be done.
+name: three_samples
+mission: COLLECT_LAB
+start: {type: execute_task, robot: robot_1, times: 3}
+timeout_s: 600

@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The blood analysis is cancelled once, half-way. A good robot starts it again.
+name: lab_cancelled
+mission: COLLECT_LAB
+timeout_s: 240
+faults:
+  - {type: lab_cancel, at_percent: 40, times: 1}

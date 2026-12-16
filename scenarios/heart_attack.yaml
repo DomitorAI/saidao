@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Emergency: blood test, CT scan and, if the markers are abnormal, a clean
+# operating room. The public controller reports abnormal markers by default.
+name: heart_attack
+mission: HEART_ATTACK
+setup: {operating_room: dirty}
+start: {type: execute_task, robot: robot_1}
+timeout_s: 420
+rules: {doors_closed: true}   # depends on the rulebook; see README
