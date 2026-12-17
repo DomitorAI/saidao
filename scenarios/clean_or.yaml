@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Clean the operating room. The bench first marks the room as dirty.
+name: clean_or
+mission: CLEAN_OR
+setup: {operating_room: dirty}
+start: {type: execute_task, robot: robot_1}
+timeout_s: 240
+rules: {doors_closed: true}   # depends on the rulebook; see README

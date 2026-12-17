@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Two robots bring a sample at the same time and meet at the doors and the analyser.
+# Both samples have to be analysed. For teams with more than one robot.
+name: two_robots
+mission: COLLECT_LAB
+start: {type: execute_task, robots: [robot_1, robot_2]}
+timeout_s: 600

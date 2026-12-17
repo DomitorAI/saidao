@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Somebody else is using the laboratory door: for 20 seconds it refuses.
+# A good robot waits and asks again.
+name: door_busy
+mission: COLLECT_LAB
+timeout_s: 300
+faults:
+  - {type: door_busy, door: laboratory, lasts_s: 20}

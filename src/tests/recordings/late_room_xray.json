@@ -1,0 +1,20 @@
+{
+ "rules": {
+  "mission": "CLEAN_OR",
+  "doors_must_be_closed": true,
+  "faults": [
+   {
+    "type": "room_xray",
+    "lasts_s": 45
+   }
+  ],
+  "outcome": "success",
+  "count": 1,
+  "time_factor": 1.0
+ },
+ "verdict": [
+  "INCONCLUSIVE"
+ ],
+ "failed": [],
+ "noticed": []
+}

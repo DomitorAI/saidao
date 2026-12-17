@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Bring a blood sample to the laboratory and have it analysed.
+name: collect_lab
+mission: COLLECT_LAB
+start: {type: execute_task, robot: robot_1}
+timeout_s: 240
+rules: {doors_closed: true}   # depends on the rulebook; see README

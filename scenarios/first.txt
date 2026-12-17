@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# To begin with: run scenarios/first.txt (about 15 minutes)
+collect_lab.yaml
+guide_ct.yaml
+clean_or.yaml
+door_blocked.yaml
+door_blocked_forever.yaml
+lab_cancelled.yaml
+scan_stopped.yaml
+room_xray.yaml
